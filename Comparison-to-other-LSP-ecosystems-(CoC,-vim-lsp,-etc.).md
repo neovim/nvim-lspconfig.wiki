@@ -31,6 +31,7 @@ All clients are terrific and have amazing communities of contributors.
   * the built-in client does not implement autocompletion; you will need a plugin for this;
   * autocompletion is not a part of the LSP specification, only completion is.
 * CoC.nvim manages its own plugins (snippets, fuzzy searchers, lists):
+  * the built-in client does not need to be installed;
   * users will typically install lspconfig plus an autocomplete extension plus a snippets extension via their choice of package manager;
 * CoC.nvim has a dedicated plugin (and maintainer) per language:
   * nvim-lspconfig supports a large number of language servers, but doesn't implement off-spec functionality like CoC does for each one;
