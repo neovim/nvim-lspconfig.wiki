@@ -26,7 +26,7 @@ lspconfig.ccls.setup {
 }
 ```
 
-Alternatively, just special case the server!
+Alternatively, just special case the server:
 
 ```lua
 local formatting_callback = function(client, bufnr)
