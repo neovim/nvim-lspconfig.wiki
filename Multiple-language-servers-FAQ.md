@@ -1,6 +1,6 @@
 Multiple language servers with the built-in client are supported, however, it is highly recommended to avoid this if possible. Each server attached to a buffer carries a small amount of performance overhead, and the response to each request is overwritten by the previous server's response.
 
-* I see multiple formatting options and I want a single server to format, how do I do this?
+### I see multiple formatting options and I want a single server to format, how do I do this?
 
 Consider if you should be mapping the key that calls `vim.lsp.buf.formatting()`, if (for example) you want to only call a specific server, drop down into the request interface.
 
