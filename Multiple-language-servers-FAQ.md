@@ -9,7 +9,7 @@ local formatting_callback = function(client, bufnr)
   vim.keymap.set('n', '<leader>f', function()
     local params = util.make_formatting_params({})
     client.request('textDocument/formatting', params, nil, bufnr) 
-  end)
+  end, {buffer = bufnr})
 end
 
 lspconfig.clangd.setup {
@@ -33,7 +33,7 @@ local formatting_callback = function(client, bufnr)
   vim.keymap.set('n', '<leader>f', function()
     local params = util.make_formatting_params({})
     client.request('textDocument/formatting', params, nil, bufnr) 
-  end)
+  end, { buffer = bufnr })
 end
 
 local servers = {'clangd', 'ccls'}
