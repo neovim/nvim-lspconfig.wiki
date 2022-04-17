@@ -5,6 +5,8 @@ Multiple language servers with the built-in client are supported, however, it is
 Consider if you should be mapping the key that calls `vim.lsp.buf.formatting()`, if (for example) you want to only call a specific server, drop down into the request interface.
 
 ```lua
+local util = require 'vim.lsp.util'
+
 local formatting_callback = function(client, bufnr)
   vim.keymap.set('n', '<leader>f', function()
     local params = util.make_formatting_params({})
@@ -29,6 +31,8 @@ lspconfig.ccls.setup {
 Alternatively, just special case the server:
 
 ```lua
+local util = require 'vim.lsp.util'
+
 local formatting_callback = function(client, bufnr)
   vim.keymap.set('n', '<leader>f', function()
     local params = util.make_formatting_params({})
