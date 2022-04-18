@@ -285,7 +285,7 @@ vim.lsp.diagnostic.set_signs = set_signs_limited
 
 [source](https://www.reddit.com/r/neovim/comments/mvhfw7/can_built_in_lsp_diagnostics_be_limited_to_show_a/gvd8rb9/?utm_source=reddit&utm_medium=web2x&context=3)
 
-After neovim 0.7, just need to use `vim.diagnostic.config()` to set how diagnostics displayed in virtual text, float, and signs. For example
+After neovim 0.7, just need to use `vim.diagnostic.config()` to set how diagnostics are displayed in virtual text, float, and signs. For example
 ```lua
 vim.diagnostic.config({
   virtual_text = {
