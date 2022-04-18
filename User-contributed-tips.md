@@ -285,6 +285,28 @@ vim.lsp.diagnostic.set_signs = set_signs_limited
 
 [source](https://www.reddit.com/r/neovim/comments/mvhfw7/can_built_in_lsp_diagnostics_be_limited_to_show_a/gvd8rb9/?utm_source=reddit&utm_medium=web2x&context=3)
 
+After neovim 0.7, just need to use `vim.diagnostic.config()` to set how diagnostics displayed in virtual text, float, and signs. For example
+```lua
+vim.diagnostic.config({
+  virtual_text = {
+    source = 'always',
+    prefix = '■',
+    -- Only show virtual text matching the given severity
+    severity = {
+      -- Specify a range of severities
+      min = vim.diagnostic.severity.ERROR,
+    },
+  },
+  float = {
+    source = 'always',
+    border = 'rounded',
+  },
+  signs = true,
+  underline = true,
+  update_in_insert = false,
+  severity_sort = true,
+```
+
 # jsonls
 
 ## Use JSON schemas from SchemaStore
