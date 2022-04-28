@@ -23,7 +23,7 @@ require("nvim-lsp-installer").setup {
   ensure_installed = servers
 }
 
-for _, lsp in ipairs(servers) do
-  require('lspconfig').setup {}
+for _, server in ipairs(servers) do
+  require('lspconfig')[server].setup {}
 end
 ```
