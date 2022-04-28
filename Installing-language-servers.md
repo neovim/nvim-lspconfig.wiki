@@ -7,7 +7,7 @@ The installation instructions for each server are in [server_configurations.md](
 
 Use [nvim-lsp-installer](https://github.com/williamboman/nvim-lsp-installer). After adding both lspconfig and `nvim-lsp-installer` to your packages, the integration is seamless.
 
-```
+```lua
 require("nvim-lsp-installer").setup{}
 require('lspconfig').pyright.setup {}
 ```
