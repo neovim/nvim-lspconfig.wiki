@@ -15,7 +15,7 @@ require('lspconfig').pyright.setup {}
 
 Then run `:LspInstall pyright`, and pyright should now be available.
 
-If you want to ensure a reproducible setup, where all language servers are installed automatically:
+If you want to ensure servers are always installed:
 
 ```lua
 local servers = { "sumneko_lua", "rust_analyzer" },
