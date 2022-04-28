@@ -11,3 +11,5 @@ Use [nvim-lsp-installer](https://github.com/williamboman/nvim-lsp-installer). Af
 require("nvim-lsp-installer").setup{}
 require('lspconfig').pyright.setup {}
 ```
+
+Then run `:LspInstall pyright`, and pyright should now be available.
