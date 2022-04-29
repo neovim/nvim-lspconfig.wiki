@@ -9,7 +9,7 @@ It is preferred to use your system package manager if possible, as this will han
 Use [nvim-lsp-installer](https://github.com/williamboman/nvim-lsp-installer). After adding both lspconfig and `nvim-lsp-installer` to your packages, the integration is seamless.
 
 ```lua
-require("nvim-lsp-installer").setup{}
+require("nvim-lsp-installer").setup {}
 require('lspconfig').pyright.setup {}
 ```
 
@@ -26,4 +26,17 @@ require("nvim-lsp-installer").setup {
 for _, server in ipairs(servers) do
   require('lspconfig')[server].setup {}
 end
+```
+
+Or alternatively, to automatically install servers that are set up via lspconfig:
+
+```lua
+require("nvim-lsp-installer").setup {
+  automatic_installation = true
+}
+
+local lspconfig = require('lspconfig')
+
+lspconfig.sumneko_lua.setup {}
+lspconfig.rust_analyzer.setup {}
 ```
