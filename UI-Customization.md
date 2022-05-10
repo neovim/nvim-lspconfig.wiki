@@ -253,7 +253,13 @@ if client.resolved_capabilities.document_highlight then
     hi! LspReferenceText cterm=bold ctermbg=red guibg=LightYellow
     hi! LspReferenceWrite cterm=bold ctermbg=red guibg=LightYellow
   ]]
-  vim.api.nvim_create_augroup('lsp_document_highlight', {})
+  vim.api.nvim_create_augroup('lsp_document_highlight', {
+    clear = false
+  })
+  vim.api.nvim_clear_autocmds({
+    buffer = bufnr,
+    group = 'lsp_document_highlight',
+  })
   vim.api.nvim_create_autocmd({ 'CursorHold', 'CursorHoldI' }, {
     group = 'lsp_document_highlight',
     buffer = bufnr,
