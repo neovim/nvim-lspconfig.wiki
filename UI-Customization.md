@@ -273,7 +273,7 @@ if client.resolved_capabilities.document_highlight then
 end
 ```
 
-Note this requires Neovim v0.7 which introduces `vim.keymap.set`. If you are using Neovim with version prior to v0.7 then use the following:
+Note this requires Neovim v0.7 which introduces `vim.api.nvim_create_augroup` and `vim.api.nvim_create_autocmd`. If you are using Neovim with version prior to v0.7 then use the following:
 <details>
   <summary>Click to expand</summary>
 
@@ -292,3 +292,6 @@ if client.resolved_capabilities.document_highlight then
   ]]
 end
 ```
+</details>
+
+If you are on Neovim v0.8, `client.resolved_capabilities.document_highlight` is deprecated. In its place, use `client.server_capabilities.documentHighlightProvider`.
