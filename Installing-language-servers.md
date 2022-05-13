@@ -18,19 +18,6 @@ Then run `:LspInstall pyright`, and pyright should now be available.
 If you want to ensure servers are always installed:
 
 ```lua
-local servers = { "sumneko_lua", "rust_analyzer" }
-require("nvim-lsp-installer").setup {
-  ensure_installed = servers
-}
-
-for _, server in ipairs(servers) do
-  require('lspconfig')[server].setup {}
-end
-```
-
-Or alternatively, to automatically install servers that are set up via lspconfig:
-
-```lua
 require("nvim-lsp-installer").setup {
   automatic_installation = true
 }
