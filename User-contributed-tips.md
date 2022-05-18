@@ -324,10 +324,13 @@ require('lspconfig').jsonls.setup {
   settings = {
     json = {
       schemas = require('schemastore').json.schemas(),
+      validate = { enable = true },
     },
   },
 }
 ```
+
+For an explanation of why the `validate = { enable = true }` option is recommended, see [SchemaStore.nvim#8](https://github.com/b0o/SchemaStore.nvim/issues/8).
 
 To use a subset of the catalog, you can select schemas by name (see [the catalog](https://github.com/SchemaStore/schemastore/blob/master/src/api/json/catalog.json) for a full list):
 
@@ -341,6 +344,7 @@ require('lspconfig').jsonls.setup {
           'package.json',
         },
       },
+      validate = { enable = true },
     },
   },
 }
@@ -358,6 +362,7 @@ require('lspconfig').jsonls.setup {
           'package.json',
         },
       },
+      validate = { enable = true },
     },
   },
 }
@@ -379,6 +384,7 @@ require('lspconfig').jsonls.setup {
           },
         },
       },
+      validate = { enable = true },
     },
   },
 }
@@ -406,10 +412,12 @@ require('lspconfig').jsonls.setup {
           },
         }
       ),
+      validate = { enable = true },
     },
   },
 }
 ```
+
 # ltex-ls
 
 To add the user dictionary from the built-in Neovim spell checker to `ltex-ls`, add the following to your LSP setup:
