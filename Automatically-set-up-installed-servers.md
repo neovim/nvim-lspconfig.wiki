@@ -1,0 +1,22 @@
+It is possible to automatically set up the servers installed by nvim-lsp-installer, instead of doing it manually.
+
+```lua
+local lsp_installer = require("nvim-lsp-installer")
+local lspconfig = require("lspconfig")
+
+-- 1. (optional) Override the default configuration to be applied to all servers.
+lspconfig.util.default_config = vim.tbl_extend(
+    "force",
+    lspconfig.util.default_config,
+    {
+        on_attach = on_attach
+    }
+)
+
+-- 2. Loop through all of the installed servers and set it up via lspconfig
+for _, server in ipairs(lsp_installer.get_installed_servers()) do
+  lspconfig[server.name].setup {}
+end
+```
+
+Note that restarting Neovim will be required after installing a new server for it to be set up!
