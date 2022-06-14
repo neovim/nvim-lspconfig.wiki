@@ -4,6 +4,8 @@ It is possible to automatically set up the servers installed by nvim-lsp-install
 local lsp_installer = require("nvim-lsp-installer")
 local lspconfig = require("lspconfig")
 
+lsp_installer.setup {}
+
 -- 1. (optional) Override the default configuration to be applied to all servers.
 lspconfig.util.default_config = vim.tbl_extend(
     "force",
