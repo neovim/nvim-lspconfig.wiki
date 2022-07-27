@@ -6,24 +6,4 @@ It is preferred to use your system package manager if possible, as this will han
 
 ### Automatically
 
-Use [nvim-lsp-installer](https://github.com/williamboman/nvim-lsp-installer). After adding both lspconfig and `nvim-lsp-installer` to your packages, the integration is seamless.
-
-```lua
-require("nvim-lsp-installer").setup {}
-require("lspconfig").pyright.setup {}
-```
-
-Then run `:LspInstall pyright`, and pyright should now be available.
-
-If you want to ensure servers are always installed:
-
-```lua
-require("nvim-lsp-installer").setup {
-  automatic_installation = true
-}
-
-local lspconfig = require("lspconfig")
-
-lspconfig.sumneko_lua.setup {}
-lspconfig.rust_analyzer.setup {}
-```
+~~Use [nvim-lsp-installer](https://github.com/williamboman/nvim-lsp-installer).~~ No longer maintained.
