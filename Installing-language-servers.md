@@ -6,4 +6,4 @@ It is preferred to use your system package manager if possible, as this will han
 
 ### Automatically
 
-~~Use [nvim-lsp-installer](https://github.com/williamboman/nvim-lsp-installer).~~ No longer maintained.
+Try https://github.com/williamboman/mason.nvim
