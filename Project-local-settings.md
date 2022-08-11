@@ -39,7 +39,7 @@ nvim_lsp.rust_analyzer.setup {
       client.config.settings.xxx = "zzzz"
     end
 
-    client.notify("workspace/didChangeConfiguration")
+    client.notify("workspace/didChangeConfiguration", { settings = client.config.settings })
     return true
   end
 }
