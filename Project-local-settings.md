@@ -34,14 +34,18 @@ nvim_lsp.rust_analyzer.setup {
     local path = client.workspace_folders[1].name
 
     if path == '/path/to/project1' then
-      client.config.settings.xxx = "yyyy"
-    elseif path == '/path/to/project2' then
-      client.config.settings.xxx = "zzzz"
+      client.config.settings["rust-analyzer"].checkOnSave.overrideCommand = { "cargo", "check" }
+    elseif path == '/path/to/rust' then
+      client.config.settings["rust-analyzer"].checkOnSave.overrideCommand = { "python3", "x.py", "check", "--stage", "1" }
     end
 
     client.notify("workspace/didChangeConfiguration", { settings = client.config.settings })
     return true
   end
+  -- NOTE: you must spell out the config you wanna change in `on_init` inside `settings`, like:
+  settings = {
+    checkOnSave = { overrideCommand = {} } -- here
+  }
 }
 ```
 
