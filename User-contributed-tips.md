@@ -98,7 +98,7 @@ nnoremap <leader>h :ClangdSwitchSourceHeaderVSplit<CR>
 ```
 
 # diagnosticls
-[Auto generated config link](https://github.com/neovim/nvim-lspconfig/blob/master/CONFIG.md#diagnosticls)
+[Auto generated config link](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#diagnosticls)
 
 ## eslint
 The following is an example of integrating with eslint, it uses the **.eslinrc.js** file to identify the project root, and then uses the instance of eslint available in **node_modules**:
