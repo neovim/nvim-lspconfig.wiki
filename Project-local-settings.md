@@ -41,7 +41,7 @@ nvim_lsp.rust_analyzer.setup {
 
     client.notify("workspace/didChangeConfiguration", { settings = client.config.settings })
     return true
-  end
+  end,
   -- NOTE: you must spell out the config you wanna change in `on_init` inside `settings`, like:
   settings = {
     checkOnSave = { overrideCommand = {} } -- here
