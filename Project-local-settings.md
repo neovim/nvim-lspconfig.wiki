@@ -44,7 +44,7 @@ nvim_lsp.rust_analyzer.setup {
   end,
   -- NOTE: you must spell out the config you wanna change in `on_init` inside `settings`, like:
   settings = {
-    checkOnSave = { overrideCommand = {} } -- here
+    ['rust-analyzer'] = { checkOnSave = { overrideCommand = {} } } -- here
   }
 }
 ```
