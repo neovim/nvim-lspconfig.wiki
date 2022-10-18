@@ -16,3 +16,4 @@ Some servers send requests outside of the language server protocol specification
 * [clangd_extensions.nvim](https://github.com/p00f/clangd_extensions.nvim) Clangd's extra features (inlay hints, type hierarchy, ...etc) for C and C++
 * [Ionide](https://github.com/ionide/Ionide-vim) for [F#](https://fsharp.org)
 * [deno-nvim](https://github.com/sigmaSd/deno-nvim) (Deno's lsp)
+* [haskell-tools.nvim](https://github.com/MrcJkb/haskell-tools.nvim) (Haskell's [haskell-language-server](https://haskell-language-server.readthedocs.io/en/latest/))
