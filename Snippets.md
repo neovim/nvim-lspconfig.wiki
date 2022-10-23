@@ -102,6 +102,56 @@ for _, lsp in ipairs(servers) do
 end
 ```
 
+## nvim-cmp and vsnips
+
+Setup is similar to the `luasnip` section above, but instead use calls to `vsnips` functions inside `cmp.setup`.
+- https://github.com/hrsh7th/cmp-vsnip
+- https://github.com/hrsh7th/vim-vsnip
+
+```lua
+-- install cmp-vsnip and vim-vsnip with your plugin manager of choice
+
+-- Setup nvim-cmp.
+local cmp = require'cmp'
+local feedkeys = require'cmp.utils.feedkeys'
+
+local t = function (str)
+    return vim.api.nvim_replace_termcodes(str, true, true, true)
+end
+
+-- define other bindings and settings in this setup, only the relevant vsnips bindings are shown here
+cmp.setup({
+  snippet = {
+    expand = function(args)
+      vim.fn["vsnip#anonymous"](args.body) -- For `vsnip` users.
+    end,
+  },
+  mapping = cmp.mapping.preset.insert({
+    -- snippet movement with vsnips
+    ['<C-j>'] = cmp.mapping(function (fallback)
+        if vim.fn['vsnip#jumpable'](1) == 1 then
+            feedkeys.call(t"<Plug>(vsnip-jump-next)", "")
+        else
+            fallback()
+        end
+    end, { 'i', 's', 'c' }),
+    ['<C-h>'] = cmp.mapping(function (fallback)
+        if vim.fn['vsnip#jumpable'](-1) == 1 then
+            feedkeys.call(t"<Plug>(vsnip-jump-prev)", "")
+        else
+            fallback()
+        end
+    end, { 'i', 's', 'c' }),
+  }),
+  sources = cmp.config.sources({
+    { name = 'path' },
+    { name = 'buffer' },
+    { name = 'nvim_lsp' },
+    { name = 'vsnip' },
+  }),
+})
+```
+
 ## null-ls + LuaSnip
 
 ```lua
