@@ -265,7 +265,7 @@ if client.resolved_capabilities.document_highlight then
     buffer = bufnr,
     callback = vim.lsp.buf.document_highlight,
   })
-  vim.api.nvim_create_autocmd('CursorMoved', {
+  vim.api.nvim_create_autocmd({ 'CursorMoved', 'CursorMovedI' }, {
     group = 'lsp_document_highlight',
     buffer = bufnr,
     callback = vim.lsp.buf.clear_references,
@@ -288,6 +288,7 @@ if client.resolved_capabilities.document_highlight then
       autocmd! CursorHold <buffer> lua vim.lsp.buf.document_highlight()
       autocmd! CursorHoldI <buffer> lua vim.lsp.buf.document_highlight()
       autocmd! CursorMoved <buffer> lua vim.lsp.buf.clear_references()
+      autocmd! CursorMovedI <buffer> lua vim.lsp.buf.clear_references()
     augroup END
   ]]
 end
