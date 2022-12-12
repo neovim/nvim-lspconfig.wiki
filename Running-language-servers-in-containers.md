@@ -1,10 +1,29 @@
-# Preface
+# Running language servers in containers
 
 Say you are developing code on a local install of a newer Linux distribution to get all the features offered there, but the code you are developing is intended to be run on a more legacy system. The libraries it needs to run, etc. all won't work on your host system, nor do you want them there, so you actually run and build the code inside of a [Docker](https://docs.docker.com/) container. The process of getting each language server to work might be a bit nuanced, but this page will help you get started and help bring to light some troubles that might occur along the way.
 
-My creating of this page came out of a conversation with [@mjlbach](https://github.com/mjlbach) on the [nvim-lspconfig Q&A thread](https://github.com/neovim/nvim-lspconfig/discussions/667), and is very much a first attempt. Feel free to add other tips for other language servers as the might not all be the same as `clangd`, or edit this page as you make improvements & find fixes.
+# General example (pylsp)
 
-# Language servers
+```lua
+require('lspconfig')['pylsp'].setup {
+  before_init = function(params)
+    params.processId = vim.NIL
+  end,
+  cmd = {
+    'docker',
+    'run',
+    '-i',
+    '--rm',
+    '-v',
+    '/local/path/to/project:/container/path/to/project',
+    'your_project_image:your_project_tag',
+    'pylsp'
+  },
+  ...
+}
+```
+
+# Language servers specific examples
 
 ## clangd
 
