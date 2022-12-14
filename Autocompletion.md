@@ -85,7 +85,7 @@ The above snippet maps the necessary confirm on enter mapping to use auto-import
 3. Follow the prompts to create a project
 3. `npm install lodash --save`
 4. `npm install @types/lodash --save-dev`
-5. `echo import { } from "lodash" >> index.js`
+5. `echo 'import { } from "lodash"' >> index.js`
 6. `nvim index.js`
 7. Check the language server is running with `:LspInfo`
 8. type `debounce` on line 2 and hit `enter` (`<CR>`)
