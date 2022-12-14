@@ -81,7 +81,7 @@ cmp.setup {
 The above snippet maps the necessary confirm on enter mapping to use auto-import. An example to show how this works:
 
 1. Make sure tsserver is installed according to the lspconfig wiki, and if you want, use our [autocompletion example init.lua](https://github.com/mjlbach/defaults.nvim/blob/master/init.lua).
-2. `mkdir test && cd test && npm init`
+2. `mkdir test && cd test && npm init -y`
 3. Follow the prompts to create a project
 3. `npm install lodash --save`
 4. `npm install @types/lodash --save-dev`
