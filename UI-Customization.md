@@ -244,7 +244,7 @@ vim.cmd [[
 
 ### Highlight symbol under cursor
 
-Add the following to your on_attach (this allows checking server capabilities to avoid calling invalid commands.
+Add the following to your on_attach (this allows checking server capabilities to avoid calling invalid commands).
 
 ```lua
 if client.resolved_capabilities.document_highlight then
