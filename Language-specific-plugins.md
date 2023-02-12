@@ -17,3 +17,4 @@ Some servers send requests outside of the language server protocol specification
 * [Ionide](https://github.com/ionide/Ionide-vim) for [F#](https://fsharp.org)
 * [deno-nvim](https://github.com/sigmaSd/deno-nvim) (Deno's lsp)
 * [haskell-tools.nvim](https://github.com/MrcJkb/haskell-tools.nvim) (Haskell's [haskell-language-server](https://haskell-language-server.readthedocs.io/en/latest/))
+* [ng.nvim](https://github.com/joeveiga/ng.nvim) ([angularls](https://github.com/angular/vscode-ng-language-service) custom features, e.g. go to component template, go to component from template, etc.)
