@@ -1,6 +1,7 @@
-### Use exrc
-`set exrc` is [deprecated](https://github.com/neovim/neovim/issues/5784#issuecomment-506993689) after Neovim v0.4.0. Use other methods instead.
 
+### Use exrc
+> _**Warning**: `set exrc` is [deprecated](https://github.com/neovim/neovim/issues/5784#issuecomment-506993689) after Neovim v0.4.0. Use other methods instead._
+<details>
 Before doing this, please familiarize yourself with the risk of automatically running project local code in the lua interpreter.
 
 Local settings can be configured by enabling the exrc option with `set exrc` in your init.vim
@@ -22,6 +23,7 @@ EOF
 
 Be aware, after enabling exrc, neovim will execute any `.nvimrc` or `.exrc` owned by 
 your user, including git clones.
+</details>
 
 ### Configure in your personal settings (init.lua)
 If the only thing you care about configuring is the language server's settings, you might be able to use the `on_init` hook and the `workspace/didChangeConfiguration` notification:
