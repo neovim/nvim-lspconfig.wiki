@@ -18,3 +18,4 @@ Some servers send requests outside of the language server protocol specification
 * [deno-nvim](https://github.com/sigmaSd/deno-nvim) (Deno's lsp)
 * [haskell-tools.nvim](https://github.com/MrcJkb/haskell-tools.nvim) (Haskell's [haskell-language-server](https://haskell-language-server.readthedocs.io/en/latest/))
 * [ng.nvim](https://github.com/joeveiga/ng.nvim) ([angularls](https://github.com/angular/vscode-ng-language-service) custom features, e.g. go to component template, go to component from template, etc.)
+* [ltex_extra.nvim](https://github.com/barreiroleo/ltex_extra.nvim) (ltex-ls) support for actions such as "add to dictionary"
