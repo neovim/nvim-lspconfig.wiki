@@ -6,7 +6,8 @@ Some servers send requests outside of the language server protocol specification
 * [nvim-metals](https://github.com/scalameta/nvim-metals) (Scala's [Metals](https://scalameta.org/metals/))
 * [flutter-tools.nvim](https://github.com/akinsho/flutter-tools.nvim) ([Flutter](https://flutter.dev/))
 * [rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim/) (Rust's [rust-analyzer](https://rust-analyzer.github.io/))
-* [typescript.nvim](https://github.com/jose-elias-alvarez/typescript.nvim) (Support for tsserver's off-spec features)
+* [typescript-tools.nvim](https://github.com/pmizio/typescript-tools.nvim) (Lua port of the typescript VSCode plugin, adding many off-spec featuers)
+* [typescript.nvim](https://github.com/jose-elias-alvarez/typescript.nvim) (**[Deprecated](https://github.com/jose-elias-alvarez/typescript.nvim/issues/80)** - Support for tsserver's off-spec features)
 * [lean.nvim](https://github.com/Julian/lean.nvim) ([Lean](https://leanprover.github.io/))
 * [SchemaStore.nvim](https://github.com/b0o/SchemaStore.nvim) (jsonls): Note, this provides schemas for jsonls but still depends on lspconfig.
 * [grammar-guard.nvim](https://github.com/brymer-meneses/grammar-guard.nvim) (ltex-ls)
