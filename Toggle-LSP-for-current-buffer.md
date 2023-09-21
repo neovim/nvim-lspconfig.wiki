@@ -1,4 +1,4 @@
-To start an LSP client for the current buffer — or stop an active one — you can use a function like the following:
+To start an LSP client for the current buffer — or stop an attached one — you can use a function like the following:
 
 ```lua
 local toggle_lsp_client = function()
