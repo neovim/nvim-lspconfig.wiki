@@ -1,0 +1,15 @@
+To start an LSP client for the current buffer — or stop an active one — you can use a function like the following:
+
+```lua
+local toggle_lsp_client = function()
+  local buf = vim.api.nvim_get_current_buf()
+  local clients = vim.lsp.get_active_clients({ bufnr = buf })
+  if not vim.tbl_isempty(clients) then
+    vim.cmd("LspStop")
+  else
+    vim.cmd("LspStart")
+  end
+end
+```
+
+This could be mapped to a keybinding for convenience.
