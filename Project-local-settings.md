@@ -34,7 +34,6 @@ Give it a shot if you want project settings are managed with project itself.
 
 ### Use exrc
 
-<details>
 Before doing this, please familiarize yourself with the risk of automatically running project local code in the lua interpreter.
 
 Local settings can be configured by enabling the exrc option with `set exrc` in your init.vim
@@ -56,4 +55,3 @@ EOF
 
 Be aware, after enabling exrc, neovim will execute any `.nvimrc` or `.exrc` owned by 
 your user, including git clones.
-</details>
