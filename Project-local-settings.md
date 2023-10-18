@@ -33,7 +33,7 @@ nvim_lsp.rust_analyzer.setup {
 Give it a shot if you want project settings are managed with project itself.
 
 ### Use exrc
-> _**Warning**: `set exrc` is [deprecated](https://github.com/neovim/neovim/issues/5784#issuecomment-506993689) after Neovim v0.4.0. Use other methods instead._
+
 <details>
 Before doing this, please familiarize yourself with the risk of automatically running project local code in the lua interpreter.
 
