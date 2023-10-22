@@ -7,6 +7,8 @@ Some servers send requests outside of the language server protocol specification
 * [flutter-tools.nvim](https://github.com/akinsho/flutter-tools.nvim) ([Flutter](https://flutter.dev/))
 * [neodev.nvim](https://github.com/folke/neodev.nvim) (Neovim api and docs support for lua)
 * [rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim/) (Rust's [rust-analyzer](https://rust-analyzer.github.io/))
+* [mrcjkb/ferris.nvim](https://github.com/mrcjkb/ferris.nvim/) (A "no-`setup`" fork of `rust-tools.nvim` that removes the dependency on `lspconfig`)
+* [vxpm/ferris.nvim](https://github.com/vxpm/ferris.nvim/) (A rust-analyzer client plugin geared towards people who prefer to set up the LSP client manually)
 * [crates.nvim](https://github.com/Saecki/crates.nvim) (Rust - helps managing crates.io dependencies in Cargo.toml)
 * [typescript-tools.nvim](https://github.com/pmizio/typescript-tools.nvim) (Lua port of the typescript VSCode plugin, adding many off-spec featuers)
 * [typescript.nvim](https://github.com/jose-elias-alvarez/typescript.nvim) (**[Deprecated](https://github.com/jose-elias-alvarez/typescript.nvim/issues/80)** - Support for tsserver's off-spec features)
