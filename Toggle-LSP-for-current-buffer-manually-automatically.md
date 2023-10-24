@@ -1,3 +1,4 @@
+### Manually
 To start an LSP client for the current buffer — or stop an attached one — you can use a function like the following:
 
 ```lua
@@ -13,3 +14,8 @@ end
 ```
 
 This could be mapped to a keybinding for convenience.
+
+
+### Automatically
+Alternatively, you can use [lsp-timeout.nvim](https://github.com/hinell/lsp-timeout.nvim) plugin, to automatically shutdown and startup servers upon focus.
+
