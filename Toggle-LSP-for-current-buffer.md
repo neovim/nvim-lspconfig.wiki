@@ -17,5 +17,5 @@ This could be mapped to a keybinding for convenience.
 
 
 ### Automatically
-Alternatively, you can use [lsp-timeout.nvim](https://github.com/hinell/lsp-timeout.nvim) plugin, to automatically shutdown and startup servers upon focus.
+Alternatively, you can use [lsp-timeout.nvim](https://github.com/hinell/lsp-timeout.nvim) plugin, to automatically shutdown and startup servers upon focus. Make sure you read the troubleshooting subsection on plugins that you use that may misbehave (e.g. `null-ls` or `efm-language-server`).
 
