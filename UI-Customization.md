@@ -229,13 +229,17 @@ vim.diagnostic.config({
 See the properties of the signs with `sign list`.
 
 ```lua
-vim.fn.sign_define("DiagnosticSignError", { text = "", texthl = "DiagnosticSignError", linehl = "", numhl = "DiagnosticSignError" })
-vim.fn.sign_define("DiagnosticSignWarn",  { text = "", texthl = "DiagnosticSignWarn",  linehl = "", numhl = "DiagnosticSignWarn" })
-vim.fn.sign_define("DiagnosticSignInfo",  { text = "", texthl = "DiagnosticSignInfo",  linehl = "", numhl = "DiagnosticSignInfo" })
-vim.fn.sign_define("DiagnosticSignHint",  { text = "", texthl = "DiagnosticSignHint",  linehl = "", numhl = "DiagnosticSignHint" })
+for _, diag in ipairs({ "Error", "Warn", "Info", "Hint" }) do
+    vim.fn.sign_define("DiagnosticSign" .. diag, {
+        text = "",
+        texthl = "DiagnosticSign" .. diag,
+        linehl = "",
+        numhl = "DiagnosticSign" .. diag,
+    })
+end
 ```
 
-Depending on how your theme is styled, you may wish to replace the `numhl = "DiagnosticSign..."` with `numhl = "DiagnosticVirtualText..."` or `numhl = "DiagnosticFloating..."` to better fit the intended look.
+Depending on how your theme is styled, you may wish to replace the prefix for `numhl` with `"DiagnosticVirtualText"` or `"DiagnosticFloating"` to better fit the intended look.
 
 ### Highlight symbol under cursor
 
