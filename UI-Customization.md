@@ -50,24 +50,25 @@ M.icons = {
   Color = " ",
   Constant = " ",
   Constructor = " ",
-  Enum = "了 ",
+  Enum = " ",
   EnumMember = " ",
-  Field = " ",
+  Field = "󰄶 ",
   File = " ",
   Folder = " ",
   Function = " ",
-  Interface = "ﰮ ",
-  Keyword = " ",
+  Interface = "󰜰",
+  Keyword = "󰌆 ",
   Method = "ƒ ",
-  Module = " ",
+  Module = "󰏗 ",
   Property = " ",
-  Snippet = "﬌ ",
+  Snippet = "󰘍 ",
   Struct = " ",
   Text = " ",
   Unit = " ",
-  Value = " ",
+  Value = "󰎠 ",
   Variable = " ",
 }
+
 
 function M.setup()
   local kinds = vim.lsp.protocol.CompletionItemKind
