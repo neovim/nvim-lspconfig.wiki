@@ -21,7 +21,7 @@ return M
 And the following in your configuration to call the function:
 
 ```lua
-vim.api.nvim_create_autocmd({"CursorHold", "CursorHoldI"} {
+vim.api.nvim_create_autocmd({"CursorHold", "CursorHoldI"}, {
   group = vim.api.nvim_create_augroup("code_action_sign", { clear = true }),
   callback = function()
     require('code_action_utils').code_action_listener()
