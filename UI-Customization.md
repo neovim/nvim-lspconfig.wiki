@@ -130,7 +130,7 @@ end
 vim.api.nvim_create_autocmd("CursorHold", {
   group = vim.api.nvim_create_augroup("print_diagnostics", { clear = true }),
   callback = PrintDiagnostics
-}
+})
 ```
 ### Show line diagnostics automatically in hover window
 
@@ -143,7 +143,7 @@ vim.api.nvim_create_autocmd({ "CursorHold", "CursorHoldI" }, {
   callback = function ()
     vim.diagnostic.open_float(nil, {focus=false})
   end
-}
+})
 ```
 
 For diagnostics for specific cursor position
@@ -153,7 +153,7 @@ vim.api.nvim_create_autocmd({ "CursorHold", "CursorHoldI" }, {
   callback = function ()
     vim.diagnostic.open_float(nil, {focus=false, scope="cursor"})
   end
-}
+})
 ```
 
 After neovim 0.7, put the code below into `on_attach()`
