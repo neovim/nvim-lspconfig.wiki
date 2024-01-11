@@ -17,13 +17,15 @@ The `settings` table is sent to the language server via a [workspace/didChangeCo
 
 In most cases, the default settings are correct. If you would like to override the settings you can see available options in [server_configurations.md](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md), these are auto-generated from the `package.json` used by the vscode plugin leveraging the language server, if available. These are the corresponding entries of the nested settings table that you must put in settings to override that option.
 
-For [pyright](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#pyright) as an example, the `pyright.disableLanguageServices` option listed in the drop down settings menu in [server_configurations.md](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#pyright) can be sent as follows:
+For [pyright](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#pyright) as an example, the `python.analysis.autoSearchPaths` option listed in the drop down settings menu in [server_configurations.md](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md#pyright) can be set as follows:
 
 ```lua
 require('lspconfig').pyright.setup {
   settings = {
-    pyright = {
-      disableLanguageServices = true,
+    python = {
+      analysis = {
+        autoSearchPaths = false,
+      },
     },
   },
 }
