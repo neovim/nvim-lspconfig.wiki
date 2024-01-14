@@ -10,7 +10,7 @@ Some servers send requests outside of the language server protocol specification
 | lua-language-server | [neodev.nvim](https://github.com/folke/neodev.nvim) | Neovim api and docs support for lua |
 | luau-lsp | [luau-lsp.nvim](https://github.com/lopi-py/luau-lsp.nvim) | A [luau-lsp](https://github.com/JohnnyMorganz/luau-lsp/) extension to improve your experience in neovim. |
 | rust-analyzer | [rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim/) | Rust's [rust-analyzer](https://rust-analyzer.github.io/) |
-| rust-analyzer | [mrcjkb/ferris.nvim](https://github.com/mrcjkb/ferris.nvim/) | [rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim/) fork; no `lspconfig` dependency |
+| rust-analyzer | [mrcjkb/rustaceanvim](https://github.com/mrcjkb/rustaceanvim/) | [rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim/) fork; no `lspconfig` dependency |
 | rust-analyzer | [vxpm/ferris.nvim](https://github.com/vxpm/ferris.nvim/) | A rust-analyzer client plugin geared towards people who prefer to set up the LSP client manually  |
 | rust-analyzer | [crates.nvim](https://github.com/Saecki/crates.nvim) | Rust - helps managing crates.io dependencies in Cargo.toml  |
 | tsserver | [typescript-tools.nvim](https://github.com/pmizio/typescript-tools.nvim) | Lua port of the typescript VSCode plugin, adding many off-spec featuers |
