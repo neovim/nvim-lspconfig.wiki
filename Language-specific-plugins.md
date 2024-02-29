@@ -9,7 +9,7 @@ Some servers send requests outside of the language server protocol specification
 | flutter| [flutter-tools.nvim](https://github.com/akinsho/flutter-tools.nvim) | [Flutter](https://flutter.dev/)  | 
 | lua-language-server | [neodev.nvim](https://github.com/folke/neodev.nvim) | Neovim api and docs support for lua |
 | luau-lsp | [luau-lsp.nvim](https://github.com/lopi-py/luau-lsp.nvim) | A [luau-lsp](https://github.com/JohnnyMorganz/luau-lsp/) extension to improve your experience in neovim. |
-| rust-analyzer | [rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim/) | Rust's [rust-analyzer](https://rust-analyzer.github.io/) |
+| rust-analyzer | [rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim/) | **[Deprecated](https://github.com/simrat39/rust-tools.nvim/issues/422)** - Rust's [rust-analyzer](https://rust-analyzer.github.io/) |
 | rust-analyzer | [mrcjkb/rustaceanvim](https://github.com/mrcjkb/rustaceanvim/) | [rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim/) fork; no `lspconfig` dependency |
 | rust-analyzer | [vxpm/ferris.nvim](https://github.com/vxpm/ferris.nvim/) | A rust-analyzer client plugin geared towards people who prefer to set up the LSP client manually  |
 | rust-analyzer | [crates.nvim](https://github.com/Saecki/crates.nvim) | Rust - helps managing crates.io dependencies in Cargo.toml  |
