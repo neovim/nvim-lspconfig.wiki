@@ -15,7 +15,7 @@ Some servers send requests outside of the language server protocol specification
 | rust-analyzer | [crates.nvim](https://github.com/Saecki/crates.nvim) | Rust - helps managing crates.io dependencies in Cargo.toml  |
 | tsserver | [typescript-tools.nvim](https://github.com/pmizio/typescript-tools.nvim) | Lua port of the typescript VSCode plugin, adding many off-spec featuers |
 | tsserver | [typescript.nvim](https://github.com/jose-elias-alvarez/typescript.nvim) |  **[Deprecated](https://github.com/jose-elias-alvarez/typescript.nvim/issues/80)** - Support for tsserver's off-spec features  |
-| Lean language server | [lean.nvim](https://github.com/Julian/lean.nvim) | [Lean](https://leanprover.github.io/); Note: shouldn't be used along with `lspconfig` |
+| Lean Theorem Prover | [lean.nvim](https://github.com/Julian/lean.nvim) | [Lean](https://leanprover.github.io/); Note: will automatically call `setup{}` |
 | jsonls | [SchemaStore.nvim](https://github.com/b0o/SchemaStore.nvim) |  Note, this provides schemas for jsonls but still depends on lspconfig. |
 | ltex-ls | [grammar-guard.nvim](https://github.com/brymer-meneses/grammar-guard.nvim) |
 | omnisharp | [omnisharp-extended-lsp.nvim](https://github.com/Hoffs/omnisharp-extended-lsp.nvim) |  Add support for decompiling. |
