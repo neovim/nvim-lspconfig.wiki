@@ -4,7 +4,7 @@ To start an LSP client for the current buffer — or stop an attached one — yo
 ```lua
 local toggle_lsp_client = function()
   local buf = vim.api.nvim_get_current_buf()
-  local clients = vim.lsp.get_active_clients({ bufnr = buf })
+  local clients = vim.lsp.get_clients({ bufnr = buf })
   if not vim.tbl_isempty(clients) then
     vim.cmd("LspStop")
   else
