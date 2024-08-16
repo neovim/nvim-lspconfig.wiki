@@ -7,7 +7,7 @@ Some servers send requests outside of the language server protocol specification
 | jdtls | [nvim-jdtls](https://github.com/mfussenegger/nvim-jdtls) | Java's [Eclipse JDT](https://github.com/eclipse/eclipse.jdt.ls)  |
 | Metals | [nvim-metals](https://github.com/scalameta/nvim-metals) | Scala's [Metals](https://scalameta.org/metals/)  |
 | flutter| [flutter-tools.nvim](https://github.com/akinsho/flutter-tools.nvim) | [Flutter](https://flutter.dev/)  | 
-| lua-language-server | [neodev.nvim](https://github.com/folke/neodev.nvim) | Neovim api and docs support for lua |
+| lua-language-server | [lazydev.nvim](https://github.com/folke/lazydev.nvim) | Neovim api and docs support for lua |
 | luau-lsp | [luau-lsp.nvim](https://github.com/lopi-py/luau-lsp.nvim) | A [luau-lsp](https://github.com/JohnnyMorganz/luau-lsp/) extension to improve your experience in neovim. |
 | rust-analyzer | [rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim/) | **[Deprecated](https://github.com/simrat39/rust-tools.nvim/issues/422)** - Rust's [rust-analyzer](https://rust-analyzer.github.io/) |
 | rust-analyzer | [mrcjkb/rustaceanvim](https://github.com/mrcjkb/rustaceanvim/) | [rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim/) fork; no `lspconfig` dependency |
