@@ -34,15 +34,14 @@ Give it a shot if you want project settings are managed with project itself.
 
 ### Use exrc
 
-Before doing this, please familiarize yourself with the risk of automatically running project local code in the lua interpreter.
+Before doing this, please familiarize yourself with the risk of automatically running project local code in the lua interpreter (see `:h 'exrc'`).
 
 Local settings can be configured by enabling the exrc option with `set exrc` in your init.vim
-and creating a `.nvimrc` file in the project's root directory. If neovim is launched
-in the same directory as `.nvimrc`, it will evaluate your user configuration first,
-followed by the local configuration. An example `.nvimrc` might be as follows
+and creating a `.nvim.lua` file in the project's root directory. If neovim is launched
+in the same directory as `.nvim.lua`, it will evaluate your user configuration first,
+followed by the local configuration. An example `.nvim.lua` might be as follows:
 
-```vim
-lua << EOF
+```lua
   local nvim_lsp = require('lspconfig')
 
   nvim_lsp.rust_analyzer.setup {
@@ -50,8 +49,6 @@ lua << EOF
       return vim.fn.getcwd()
     end
   }
-EOF
 ```
 
-Be aware, after enabling exrc, neovim will execute any `.nvimrc` or `.exrc` owned by 
-your user, including git clones.
+Be aware, after enabling exrc, neovim will execute any `.nvim.lua`, `.nvimrc` or `.exrc` that you have added to the trust list and has not changed since you added it (neovim will prompt you for confirmation if it has changed). You might be still be tricked to run files that contain malicious code.
