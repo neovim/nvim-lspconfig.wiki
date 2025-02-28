@@ -1,3 +1,7 @@
+# This info is outdated, see [#3473](https://github.com/neovim/nvim-lspconfig/issues/3473)
+
+---
+
 Snippet support can be easily added to your config by installing an autocompletion plugin (such as [nvim-cmp](https://github.com/hrsh7th/nvim-cmp/)) and a snippets plugins (such as [LuaSnip](https://github.com/L3MON4D3/LuaSnip)):
 
 To enable snippets support for a given server with LuaSnip, the main steps are to:
