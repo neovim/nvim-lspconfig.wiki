@@ -1,3 +1,7 @@
+# This info is outdated, see [#3473](https://github.com/neovim/nvim-lspconfig/issues/3473)
+
+---
+
 Multiple language servers with the built-in client are supported, however, it is highly recommended to avoid this if possible. Each server attached to a buffer carries a small amount of performance overhead, and the response to each request is overwritten by the previous server's response.
 
 ### I see multiple formatting options and I want a single server to format, how do I do this?
