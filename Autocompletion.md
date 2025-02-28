@@ -1,3 +1,7 @@
+# This info is outdated, see [#3473](https://github.com/neovim/nvim-lspconfig/issues/3473)
+
+---
+
 # Autocompletion (not built-in) vs. completion (built-in)
 Neovim does not support built-in autocompletion. As mentioned in the readme, you can bind the completion results to omnifunc for on-demand completion. To use autocompletion, please use an external plugin. We recommend [nvim-cmp](https://github.com/hrsh7th/nvim-cmp/).
 
