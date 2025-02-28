@@ -1,3 +1,6 @@
+# This info is outdated, see [#3473](https://github.com/neovim/nvim-lspconfig/issues/3473)
+
+---
 
 **Note: these instruction assume Neovim 0.6.0 or later!**
 
