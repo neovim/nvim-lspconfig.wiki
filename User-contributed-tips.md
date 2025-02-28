@@ -1,3 +1,7 @@
+# This info is outdated, see [#3473](https://github.com/neovim/nvim-lspconfig/issues/3473)
+
+---
+
 We list here some snippets to customize the LSP experience. These are too complex/arbitrary to be enabled by default.
 
 # Range Formatting With a Motion
