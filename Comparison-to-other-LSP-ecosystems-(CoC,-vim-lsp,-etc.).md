@@ -1,3 +1,7 @@
+# This info is outdated, see [#3473](https://github.com/neovim/nvim-lspconfig/issues/3473)
+
+---
+
 # What is included in the built-in client?
 
 The built-in language server client implements the language server protocol as the [specification](https://microsoft.github.io/language-server-protocol/specifications/lsp/3.17/specification/#textDocuments) intends. The client is extensible, so plugins are free (and encouraged) to implement support for servers which add additional functionality outside the specification.
