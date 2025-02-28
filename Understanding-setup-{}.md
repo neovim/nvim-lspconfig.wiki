@@ -1,3 +1,5 @@
+# This info is outdated, see [#3473](https://github.com/neovim/nvim-lspconfig/issues/3473)
+
 The principal way of enabling a language server with lspconfig is the `setup {}` call. Setup has two primary functions:
 * Pass configuration options that are cached for a given language server (overriding the defaults)
 * Watch for buffers of a filetype that match a configured language server, launch, and attach a language server to said buffer (using a FileType autocommand)
