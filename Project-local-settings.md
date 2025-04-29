@@ -4,4 +4,4 @@ There are server configs for many LSP servers. For instance for the [lua-languag
 
 ## Use 'exrc' (project-local `.nvim.lua`)
 
-See `:help 'exrc'`: https://neovim.io/doc/user/options.html#'exrc'
+See `:help 'exrc'`: [https://neovim.io/doc/user/options.html#'exrc'](https://neovim.io/doc/user/options.html#'exrc')
