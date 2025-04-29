@@ -1,5 +1,8 @@
-### What is nvim-lspconfig? Does nvim-lspconfig provide a language server client? 
-nvim-lspconfig includes *none* of the language server client implementation. All of the code for the language server client is located in the core of neovim. Lspconfig is just "data". It provides starter configs for various LSP servers:
+### What is nvim-lspconfig? Does it provide a LSP client?
+ 
+nvim-lspconfig includes *none* of the LSP client implementation. All of the code for the LSP client is located in the core of neovim.
+
+nvim-lspconfig is just "data". It provides starter configs for various LSP servers:
 
 * Sets common `filetypes` to auto-attach to buffers.
 * Sends common server-specific initialization options and settings.
